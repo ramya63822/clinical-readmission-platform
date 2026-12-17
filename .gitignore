@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .DS_Store
+
+# Generated artifacts: rebuilt by the pipeline, and the warehouse holds logged inference requests
+data/*.db
+data/*.db-*
+models/*.pkl
